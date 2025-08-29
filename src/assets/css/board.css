@@ -1,0 +1,97 @@
+@charset "UTF-8";
+/*=================================================================================
+ * Table - common
+ =================================================================================*/
+/* table-top , table-wrap */
+.table-top{display: flex; justify-content: space-between;}
+.table-top li:last-child{margin-right:0;}
+.table-top li label{font-size:14px; font-weight:500; padding:7px 0 7px 10px; margin-right:5px; position:relative;}
+.table-top li label:before{position:absolute; top:15px; left:0; content:''; display:block; width:4px; height:4px; border-radius:50%; background-color:#137c53;}
+.table-top li input{width:120px; padding:7px 10px; border-radius:4px; border:1px solid #dde3e6;}
+.table-top li input[type="checkbox"]{border:none; width:auto; padding:7px 10px;}
+/* .table-top .search-btn2{display:inline-block; width:31px; height:31px; border-radius:0 3px 3px 0; margin-left:-10px; background:url(../img/common/ico-search.png)#636363 no-repeat center center; color:#fff;} */
+.table-top .search-btn2:hover{background-color: #565656;}
+
+ /* Search */
+.board-srch {margin-right:10px;}
+.board-srch ul{display:flex;}
+.board-srch ul li {margin-right:20px; display:flex;}
+.board-srch ul li:last-child {margin-right:0px;}
+
+/* Table > Button */
+table a.btn {padding:3px 10px;}
+
+/* Paging */
+.paging-box ul {display: flex; justify-content: center; align-items: center; padding: 30px 0 0 0;}
+.paging-box ul li a {padding: 6px 9px; display:block; width:30px; height:30px; border: 1px solid #ebebeb; text-align: center; margin-right: 10px; border-radius: 100%; background-color: #fff;}
+.paging-box ul li a:hover {background-color:#f4f8fb;}
+/* .paging-box ul li a.btn-first {background:url(../img/common/btn-first.png)no-repeat center;}
+.paging-box ul li a.btn-prev {background:url(../img/common/btn-prev.png)no-repeat center;}
+.paging-box ul li a.btn-next {background:url(../img/common/btn-next.png)no-repeat center;}
+.paging-box ul li a.btn-last {background:url(../img/common/btn-last.png)no-repeat center;} */
+.paging-box ul li a.on {background-color: #018ace; color: #fff; border: none;}
+
+/*=================================================================================
+ * Table - list, write
+ =================================================================================*/
+/* Table - List style*/
+.table-list {width:100%; border-top:2px solid #6B6D74; background-color:#fff;}
+.table-list tbody tr:hover {background-color:#f3fcff !important; color:#0092c7;}
+.table-list th {border:1px solid #E0E3E8; border-bottom:1px solid #E8EAEE; background-color:#F8F9FD; padding:7px 10px; font-weight:600;}
+.table-list th:first-child {border-left:0;}
+.table-list th:last-child {border-right:0;}
+.table-list th.value::before {display: inline-block; content: "*"; color: #E9475A; margin-right: 3px;}
+.table-list td {min-height: 32px; border:1px solid #E0E3E8; padding:6px 10px; text-align:center; font-size:15px; font-weight:400;}
+.table-list td:first-child {border-left:0;}
+.table-list td:last-child {border-right:0;}
+.table-list tr:first-child td {border-top: 0;}
+.table-list tr:nth-child(even){background-color: #FBFCFE;}
+
+/* Table - Write style*/
+.table-write { width:100%; border-top: 2px solid #6B6D74; border-collapse: inherit;}
+.table-write tbody th:first-child {border-left:0;}
+.table-write tbody td:last-child {border-right:0;}
+.table-write tbody th {padding:5px 10px; font-weight: 600; background-color: #F8F9FD; border-left:1px solid #E8EAEE; border-bottom: 1px solid #E8EAEE; border-right:1px solid #E8EAEE;  height: 35px;}
+.table-write tbody td {padding:5px 10px; border-bottom:1px solid #E0E3E8; font-weight:400;}
+.table-write tbody textarea{min-width:100%;}
+.table-write input {width:100% ; min-width: 100%;}
+.table-write input[type="radio"] {min-width: auto; width:20px;}
+.table-write input[type="date"].cal-date {min-width: auto;}
+.table-write .date-box li {width: 50%;}
+.table-write .date-box li:nth-child(2) {width: auto;}
+.table-write .select {width: 100%;}
+
+/* Table - Write2 gap style*/
+.table-write2 { width:100%; border-collapse: inherit;}
+.table-write2 th{text-align:center;}
+.table-write2 tbody th:first-child {border-left:0;}
+.table-write2 tbody td:last-child {border-right:0;}
+.table-write2 tbody th {position:relative; height:48px; padding:5px 10px; font-weight: 600; background-color: #F8F9FD; border-left:10px solid rgba(0,0,0,0); border-bottom: 10px solid rgba(0,0,0,0); border-right:none;}
+.table-write2 tbody td {position:relative; padding:5px 10px; border-bottom:10px solid rgba(0,0,0,0); font-weight:400;}
+.table-write2 tbody td > img{max-width:100%;}
+.table-write2 tbody th:before{content:''; position:absolute; left:0; top:0; width:calc(100% - 2px); height:calc(100% - 2px); border:1px solid #333;}
+.table-write2 tbody td:before{content:''; position:absolute; left:0; top:0; width:calc(100% - 2px); height:calc(100% - 2px); border:1px solid #333; border-left:none;}
+.table-write2 tbody textarea{min-width:100%;}
+.table-write2 input {width:100% ; min-width: 100%;}
+.table-write2 input[type="radio"] {min-width: auto; width:20px;}
+.table-write2 input[type="date"].cal-date {min-width: auto;}
+.table-write2 .date-box li {width: 50%;}
+.table-write2 .date-box li:nth-child(2) {width: auto;}
+.table-write2 .select {width: 100%;}
+
+/* Table - List Etc style*/
+.table-etc01 {width:100%; background-color:#fff;}
+.table-etc01 tr {min-height:20px;}
+.table-etc01 tr:hover {background-color:#f4f8fb;}
+.table-etc01 th {border-bottom:1px solid #e8e8e8; background-color:#f7f7f7; padding:5px 25px; text-align:left; font-weight:600;}
+.table-etc01 th:first-child {border-left:0;}
+.table-etc01 th:last-child {border-right:0;}
+.table-etc01 td {border-bottom:1px solid #e8e8e8; padding:6px 5px; text-align:left; font-size:13px; background-color:#fafafa;}
+.table-etc01 td:hover{background-color:#f4f8fb;}
+.table-etc01 td:first-child {border-left:0;}
+.table-etc01 td:last-child {border-right:0;}
+
+
+/*=================================================================================
+ * Table - thumb (썸네일)
+ =================================================================================*/
